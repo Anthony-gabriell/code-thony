@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CODE THONY // LOGS & BRAIN DUMP — Textos, opiniões sobre tecnologia, arquitetura de sistemas, bastidores de código e ideias soltas de Gabriel Anthony.">
-  <title>CODE THONY // Logs</title>
+  <title>CODE THONY</title>
 
   <!-- Google Fonts: Orbitron, Rajdhani & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="../Image/logo2.png">
+  <link rel="icon" type="image/png" href="../Image/logo.png">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/main.css">
@@ -60,7 +60,7 @@
       </div>
 
       <div class="nav-right">
-        <a href="contato.html" class="btn-cta-nav">Contato // Ping</a>
+        <a href="contato.html" class="btn-cta-nav">Contato</a>
         <button class="hamburger" id="hamburger" aria-label="Abrir menu">
           <span></span><span></span><span></span>
         </button>
@@ -70,7 +70,7 @@
     <!-- Fullscreen HUD menu overlay -->
     <div class="menu-overlay" id="menuOverlay">
       <button class="menu-close" id="menuClose" aria-label="Fechar menu">✕</button>
-      <span class="menu-overlay-label">// NAVIGATION MATRIX</span>
+      <span class="menu-overlay-label">// MENU DE NAVEGAÇÃO</span>
       <nav class="menu-overlay-nav">
         <a href="index.html" class="menu-link">Home</a>
         <a href="projetos.html" class="menu-link">Projetos</a>
@@ -135,7 +135,7 @@
                 <span class="log-card__date">LOG_041</span>
               </div>
               <h3 class="shard-title">Rodando LLMs no fluxo diário de análise de mercado no Trade Mind</h3>
-              <p class="shard-desc">Como estruturei coleta determinística em Python antes de passar qualquer dado para o modelo — e por que prompt sozinho não faz milagre.</p>
+              <p class="shard-desc">Como estruturei coleta determinística em Java e Spring Boot antes de passar qualquer dado para o modelo — e por que prompt sozinho não faz milagre.</p>
               <span class="log-card__readmore">Abrir Log completo →</span>
             </article>
 
@@ -214,7 +214,7 @@
 
     <template id="log-041">
       <p>Um dos maiores erros que vejo em projetos com IA é jogar dados crus (ou pior, dados incompletos) num prompt gigante esperando que a LLM "adivinhe" o contexto de mercado.</p>
-      <p>No <strong>Trade Mind</strong>, o fluxo é dividido em duas camadas bem separadas: primeiro um pipeline em <strong>Python</strong> coleta cotações da B3 e Cripto, calcula indicadores objetivos (médias, volume, volatilidade e variações) e gera um payload JSON limpo. Só depois a LLM entra para sintetizar cenários e gerar o resumo diário legível.</p>
+      <p>No <strong>Trade Mind</strong>, o fluxo é dividido em duas camadas bem separadas: primeiro um pipeline em <strong>Java e Spring Boot</strong> coleta cotações da B3 e Cripto, calcula indicadores objetivos (médias, volume, volatilidade e variações) e gera um payload JSON limpo. Só depois a LLM entra para sintetizar cenários e gerar o resumo diário legível.</p>
 <pre>collect_market_data() -> compute_indicators() -> structured_json -> llm_briefing()</pre>
       <p>Separar cálculo determinístico de interpretação semântica reduz alucinação drasticamente e torna cada decisão auditável.</p>
     </template>
