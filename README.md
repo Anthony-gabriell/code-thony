@@ -1,4 +1,4 @@
-# CODE THONY — Hub Pessoal & Portfólio
+# CODE THONY - Hub Pessoal & Portfólio
 
 Hub pessoal e portfólio de engenharia de software de **Gabriel Anthony (Code Thony)**. Projetado com estética **Cyberpunk 2077 (HUD / Night City)** para centralizar projetos próprios, soluções para clientes, logs técnicos, materiais abertos (*Data Vault*) e canais diretos de contato.
 
