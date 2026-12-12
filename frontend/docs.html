@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CODE THONY // DATA VAULT — Documentos, guias técnicos, roadmaps e templates gratuitos para a comunidade de desenvolvedores.">
+  <title>CODE THONY // Data Vault</title>
+
+  <!-- Google Fonts: Orbitron, Rajdhani & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../Image/logo2.png">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script defer src="js/neural-bg.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-content">
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar" aria-label="Navegação principal">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo-link" aria-label="CODE THONY — Página inicial">
+          <img src="../Image/logo.png" alt="CODE THONY" class="atech-tree-img">
+          <svg class="atech-logo-svg" width="260" height="36" viewBox="0 0 260 36" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FCEE0A"/>
+                <stop offset="100%" stop-color="#00F0FF"/>
+              </linearGradient>
+            </defs>
+            <text id="atech-full" x="4" y="27"
+              font-family="'Orbitron', 'Arial Black', sans-serif"
+              font-size="22" font-weight="800"
+              fill="url(#logo-grad)"
+              letter-spacing="3"
+              style="opacity:0"
+            >CODE THONY</text>
+          </svg>
+        </a>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="blog.html">Logs</a>
+        <a href="docs.html" class="active">Docs</a>
+        <a href="contato.html">Contato</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="contato.html" class="btn-cta-nav">Contato // Ping</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Fullscreen HUD menu overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+      <button class="menu-close" id="menuClose" aria-label="Fechar menu">✕</button>
+      <span class="menu-overlay-label">// NAVIGATION MATRIX</span>
+      <nav class="menu-overlay-nav">
+        <a href="index.html" class="menu-link">Home</a>
+        <a href="projetos.html" class="menu-link">Projetos</a>
+        <a href="blog.html" class="menu-link">Logs</a>
+        <a href="docs.html" class="menu-link active">Docs</a>
+        <a href="contato.html" class="menu-link">Contato</a>
+      </nav>
+    </div>
+
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero" aria-labelledby="vault-title">
+        <div class="container page-hero__inner">
+          <span class="hud-kicker fade-in">DATA VAULT // ACESSO ABERTO À COMUNIDADE</span>
+          <h1 id="vault-title" class="fade-in">Docs &amp; Data Vault</h1>
+          <p class="fade-in">Guias práticos, PDFs, roadmaps e templates gratuitos que eu organizo e libero para acelerar quem está estudando ou colocando código em produção.</p>
+        </div>
+      </section>
+
+      <!-- Filter + Vault Grid -->
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar fade-in" role="group" aria-label="Filtrar materiais por tipo">
+            <button class="filter-btn active" data-filter="todos">TODOS</button>
+            <button class="filter-btn" data-filter="pdf">PDF</button>
+            <button class="filter-btn" data-filter="guia">GUIA</button>
+            <button class="filter-btn" data-filter="roadmap">ROADMAP</button>
+            <button class="filter-btn" data-filter="template">TEMPLATE</button>
+          </div>
+
+          <div class="shard-grid">
+
+            <!-- Doc 1 -->
+            <article class="data-shard fade-in" data-category="roadmap">
+              <div class="shard-meta">
+                <div class="vault-card__icon" aria-hidden="true">
+                  <i class="fa-solid fa-route"></i>
+                </div>
+                <span class="status-badge status-badge--online">ROADMAP</span>
+              </div>
+              <h3 class="shard-title">Roadmap Backend Java &amp; Spring Boot</h3>
+              <p class="shard-desc">Trilha direta ao ponto do zero à produção: POO, Collections, SQL, Spring Boot, Security, testes automatizados, Docker e boas práticas de arquitetura.</p>
+              <div class="vault-card__info">
+                <span>ACESSO GRATUITO</span>
+                <span>ATUALIZADO // 2026</span>
+              </div>
+              <div class="shard-actions">
+                <!-- substituir pelo link real do arquivo/página -->
+                <a href="#" class="btn btn--primary btn--sm">
+                  <i class="fa-solid fa-download" aria-hidden="true"></i>
+                  Baixar / Acessar
+                </a>
+              </div>
+            </article>
+
+            <!-- Doc 2 -->
+            <article class="data-shard fade-in" data-category="pdf guia">
+              <div class="shard-meta">
+                <div class="vault-card__icon" aria-hidden="true">
+                  <i class="fa-solid fa-file-pdf"></i>
+                </div>
+                <span class="status-badge status-badge--dev">PDF</span>
+              </div>
+              <h3 class="shard-title">SQL na Prática — Guia de Bolso</h3>
+              <p class="shard-desc">Consultas essenciais, JOINs, CTEs, índices e modelagem relacional com exemplos reais para quem precisa dominar dados sem enrolação.</p>
+              <div class="vault-card__info">
+                <span>FORMATO: PDF</span>
+                <span>OPEN ACCESS</span>
+              </div>
+              <div class="shard-actions">
+                <!-- substituir pelo link real do PDF -->
+                <a href="#" class="btn btn--primary btn--sm">
+                  <i class="fa-solid fa-download" aria-hidden="true"></i>
+                  Baixar PDF
+                </a>
+              </div>
+            </article>
+
+            <!-- Doc 3 -->
+            <article class="data-shard fade-in" data-category="guia">
+              <div class="shard-meta">
+                <div class="vault-card__icon" aria-hidden="true">
+                  <i class="fa-solid fa-brain"></i>
+                </div>
+                <span class="status-badge status-badge--online">GUIA</span>
+              </div>
+              <h3 class="shard-title">Guia Prático de LLMs &amp; Agentes para Devs</h3>
+              <p class="shard-desc">Como integrar APIs de modelos de linguagem em backends reais, estruturar outputs JSON confiáveis, criar pipelines RAG e evitar custos desnecessários.</p>
+              <div class="vault-card__info">
+                <span>FORMATO: GUIA WEB</span>
+                <span>OPEN ACCESS</span>
+              </div>
+              <div class="shard-actions">
+                <!-- substituir pelo link real -->
+                <a href="#" class="btn btn--primary btn--sm">
+                  <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                  Ler Guia
+                </a>
+              </div>
+            </article>
+
+            <!-- Doc 4 -->
+            <article class="data-shard fade-in" data-category="template">
+              <div class="shard-meta">
+                <div class="vault-card__icon" aria-hidden="true">
+                  <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <span class="status-badge status-badge--live">TEMPLATE</span>
+              </div>
+              <h3 class="shard-title">Boilerplate Spring Boot Clean Architecture</h3>
+              <p class="shard-desc">Estrutura inicial pronta com camadas organizadas, tratamento global de exceções, DTOs com Records, Dockerfile enxuto e README documentado.</p>
+              <div class="vault-card__info">
+                <span>FORMATO: REPO GIT</span>
+                <span>MIT LICENSE</span>
+              </div>
+              <div class="shard-actions">
+                <a href="https://github.com/Anthony-gabriell" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  Ver Template no GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Doc 5 -->
+            <article class="data-shard fade-in" data-category="guia pdf">
+              <div class="shard-meta">
+                <div class="vault-card__icon" aria-hidden="true">
+                  <i class="fa-solid fa-microchip"></i>
+                </div>
+                <span class="status-badge status-badge--dev">GUIA</span>
+              </div>
+              <h3 class="shard-title">Checklist &amp; Lista de Peças — CyberDeck DIY</h3>
+              <p class="shard-desc">Anotações técnicas sobre Raspberry Pi, escolha de display, gerenciamento de bateria e setup mínimo de terminal Linux para projetos portáteis.</p>
+              <div class="vault-card__info">
+                <span>FORMATO: PDF / MD</span>
+                <span>EM ATUALIZAÇÃO</span>
+              </div>
+              <div class="shard-actions">
+                <!-- substituir pelo link real -->
+                <a href="#" class="btn btn--primary btn--sm">
+                  <i class="fa-solid fa-download" aria-hidden="true"></i>
+                  Acessar Material
+                </a>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="filter-empty-state" id="filterEmptyState" aria-live="polite">
+            <p class="filter-empty-message">&gt; NENHUM ARQUIVO ENCONTRADO NESTA CATEGORIA DO VAULT.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER GLOBAL -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="../Image/logo.png" alt="CODE THONY" class="footer-logo-icon">
+          <span>CODE THONY <span class="footer-status">// SYSTEM ONLINE</span></span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Links do rodapé">
+          <a href="index.html">Home</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="blog.html">Logs</a>
+          <a href="docs.html">Docs</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Redes sociais">
+          <a href="https://github.com/Anthony-gabriell" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function animateLogo() {
+    var el = document.getElementById('atech-full');
+    if (!el) return;
+    var letters = ['C','CO','COD','CODE','CODE ','CODE T','CODE TH','CODE THO','CODE THON','CODE THONY'];
+    var i = 0;
+    el.style.opacity = '1';
+    function type() {
+      if (i < letters.length) {
+        el.textContent = letters[i];
+        i++;
+        setTimeout(type, 120);
+      } else {
+        setTimeout(erase, 1200);
+      }
+    }
+    function erase() {
+      var word = 'CODE THONY';
+      var j = word.length;
+      function del() {
+        if (j > 0) {
+          el.textContent = word.substring(0, j);
+          j--;
+          setTimeout(del, 80);
+        } else {
+          el.textContent = '';
+          setTimeout(animateLogo, 500);
+        }
+      }
+      del();
+    }
+    type();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', animateLogo);
+  } else {
+    animateLogo();
+  }
+})();
+</script>
+</body>
+</html>

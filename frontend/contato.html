@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CODE THONY // Entre em contato com Gabriel Anthony — projetos, ideias, networking técnico e redes sociais.">
+  <title>CODE THONY // Contato</title>
+
+  <!-- Google Fonts: Orbitron, Rajdhani & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../Image/logo2.png">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script defer src="js/neural-bg.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-content">
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar" aria-label="Navegação principal">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo-link" aria-label="CODE THONY — Página inicial">
+          <img src="../Image/logo.png" alt="CODE THONY" class="atech-tree-img">
+          <svg class="atech-logo-svg" width="260" height="36" viewBox="0 0 260 36" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FCEE0A"/>
+                <stop offset="100%" stop-color="#00F0FF"/>
+              </linearGradient>
+            </defs>
+            <text id="atech-full" x="4" y="27"
+              font-family="'Orbitron', 'Arial Black', sans-serif"
+              font-size="22" font-weight="800"
+              fill="url(#logo-grad)"
+              letter-spacing="3"
+              style="opacity:0"
+            >CODE THONY</text>
+          </svg>
+        </a>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="blog.html">Logs</a>
+        <a href="docs.html">Docs</a>
+        <a href="contato.html" class="active">Contato</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="contato.html" class="btn-cta-nav">Contato // Ping</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Fullscreen HUD menu overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+      <button class="menu-close" id="menuClose" aria-label="Fechar menu">✕</button>
+      <span class="menu-overlay-label">// NAVIGATION MATRIX</span>
+      <nav class="menu-overlay-nav">
+        <a href="index.html" class="menu-link">Home</a>
+        <a href="projetos.html" class="menu-link">Projetos</a>
+        <a href="blog.html" class="menu-link">Logs</a>
+        <a href="docs.html" class="menu-link">Docs</a>
+        <a href="contato.html" class="menu-link active">Contato</a>
+      </nav>
+    </div>
+
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero" aria-labelledby="contato-title">
+        <div class="container page-hero__inner">
+          <span class="hud-kicker fade-in">COMMS CHANNEL // DIRECT LINK</span>
+          <h1 id="contato-title" class="fade-in">Entre em Contato</h1>
+          <p class="fade-in">Quer conversar sobre um projeto, trocar ideia sobre Java/IA, propor uma colaboração ou mandar um feedback sobre algum material do Data Vault? Dispare uma mensagem.</p>
+        </div>
+      </section>
+
+      <!-- Two-Column HUD Contact Layout -->
+      <section class="section">
+        <div class="container">
+          <div class="contact-grid">
+
+            <!-- Left: Availability & Social Links -->
+            <aside class="contact-panel fade-in" aria-label="Status e redes sociais">
+              <div>
+                <span class="hud-kicker">STATUS DO OPERADOR</span>
+                <h2 style="margin-top:6px;">Canais Diretos</h2>
+              </div>
+
+              <div class="availability-box">
+                <span class="status-dot" style="margin-top:6px;flex-shrink:0;"></span>
+                <div>
+                  <h4>ONLINE // ABERTO A CONEXÕES</h4>
+                  <p>Disponível para networking técnico, projetos desafiadores em backend/IA e colaborações com a comunidade dev.</p>
+                </div>
+              </div>
+
+              <div class="social-cards">
+                <a href="https://github.com/Anthony-gabriell" class="social-card" target="_blank" rel="noopener noreferrer">
+                  <div class="social-card__left">
+                    <span class="social-card__icon"><i class="fa-brands fa-github"></i></span>
+                    <div>
+                      <strong>GitHub</strong>
+                      <span>github.com/Anthony-gabriell</span>
+                    </div>
+                  </div>
+                  <span class="social-card__arrow">→</span>
+                </a>
+
+                <!-- substituir pelas URLs reais -->
+                <a href="https://linkedin.com" class="social-card" target="_blank" rel="noopener noreferrer">
+                  <div class="social-card__left">
+                    <span class="social-card__icon"><i class="fa-brands fa-linkedin-in"></i></span>
+                    <div>
+                      <strong>LinkedIn</strong>
+                      <span>Conectar profissionalmente</span>
+                    </div>
+                  </div>
+                  <span class="social-card__arrow">→</span>
+                </a>
+
+                <a href="https://youtube.com" class="social-card" target="_blank" rel="noopener noreferrer">
+                  <div class="social-card__left">
+                    <span class="social-card__icon"><i class="fa-brands fa-youtube"></i></span>
+                    <div>
+                      <strong>YouTube</strong>
+                      <span>Conteúdo dev, projetos &amp; bastidores</span>
+                    </div>
+                  </div>
+                  <span class="social-card__arrow">→</span>
+                </a>
+
+                <a href="https://instagram.com" class="social-card" target="_blank" rel="noopener noreferrer">
+                  <div class="social-card__left">
+                    <span class="social-card__icon"><i class="fa-brands fa-instagram"></i></span>
+                    <div>
+                      <strong>Instagram</strong>
+                      <span>Rotina de código &amp; projetos DIY</span>
+                    </div>
+                  </div>
+                  <span class="social-card__arrow">→</span>
+                </a>
+
+                <a href="mailto:gabrielanthony540@gmail.com" class="social-card">
+                  <div class="social-card__left">
+                    <span class="social-card__icon"><i class="fa-solid fa-envelope"></i></span>
+                    <div>
+                      <strong>E-mail Direto</strong>
+                      <span>gabrielanthony540@gmail.com</span>
+                    </div>
+                  </div>
+                  <span class="social-card__arrow">→</span>
+                </a>
+              </div>
+            </aside>
+
+            <!-- Right: HUD Contact Form -->
+            <!-- backend integration ready -->
+            <form class="contact-form fade-in" id="contactForm" action="#" method="POST" aria-label="Formulário de contato">
+              <div class="contact-form__head">
+                <div>
+                  <span class="hud-kicker">TERMINAL INPUT</span>
+                  <h3 style="margin-top:4px;">Enviar Transmissão</h3>
+                </div>
+                <span class="status-badge status-badge--online">SECURE</span>
+              </div>
+
+              <div class="form-group">
+                <label for="nome">// Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Como posso te chamar?" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">// E-mail</label>
+                <input type="email" id="email" name="email" placeholder="voce@dominio.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="assunto">// Assunto</label>
+                <select id="assunto" name="assunto" required>
+                  <option value="" disabled selected>Selecione o tipo de contato</option>
+                  <option value="projeto">Projeto / Freela / Oportunidade</option>
+                  <option value="colaboracao">Colaboração / Conteúdo</option>
+                  <option value="duvida">Dúvida técnica / Data Vault</option>
+                  <option value="ideia">Trocar ideia / Networking</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem">// Mensagem</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Mande os detalhes da sua ideia ou mensagem..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--full">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                Transmitir Mensagem
+              </button>
+
+              <p class="form-note">Retorno direto comigo — geralmente em até 24 horas.</p>
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER GLOBAL -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="../Image/logo.png" alt="CODE THONY" class="footer-logo-icon">
+          <span>CODE THONY <span class="footer-status">// SYSTEM ONLINE</span></span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Links do rodapé">
+          <a href="index.html">Home</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="blog.html">Logs</a>
+          <a href="docs.html">Docs</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Redes sociais">
+          <a href="https://github.com/Anthony-gabriell" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function animateLogo() {
+    var el = document.getElementById('atech-full');
+    if (!el) return;
+    var letters = ['C','CO','COD','CODE','CODE ','CODE T','CODE TH','CODE THO','CODE THON','CODE THONY'];
+    var i = 0;
+    el.style.opacity = '1';
+    function type() {
+      if (i < letters.length) {
+        el.textContent = letters[i];
+        i++;
+        setTimeout(type, 120);
+      } else {
+        setTimeout(erase, 1200);
+      }
+    }
+    function erase() {
+      var word = 'CODE THONY';
+      var j = word.length;
+      function del() {
+        if (j > 0) {
+          el.textContent = word.substring(0, j);
+          j--;
+          setTimeout(del, 80);
+        } else {
+          el.textContent = '';
+          setTimeout(animateLogo, 500);
+        }
+      }
+      del();
+    }
+    type();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', animateLogo);
+  } else {
+    animateLogo();
+  }
+})();
+</script>
+</body>
+</html>

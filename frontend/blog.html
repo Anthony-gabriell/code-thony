@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CODE THONY // LOGS & BRAIN DUMP — Textos, opiniões sobre tecnologia, arquitetura de sistemas, bastidores de código e ideias soltas de Gabriel Anthony.">
+  <title>CODE THONY // Logs</title>
+
+  <!-- Google Fonts: Orbitron, Rajdhani & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../Image/logo2.png">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script defer src="js/neural-bg.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-content">
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar" aria-label="Navegação principal">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo-link" aria-label="CODE THONY — Página inicial">
+          <img src="../Image/logo.png" alt="CODE THONY" class="atech-tree-img">
+          <svg class="atech-logo-svg" width="260" height="36" viewBox="0 0 260 36" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FCEE0A"/>
+                <stop offset="100%" stop-color="#00F0FF"/>
+              </linearGradient>
+            </defs>
+            <text id="atech-full" x="4" y="27"
+              font-family="'Orbitron', 'Arial Black', sans-serif"
+              font-size="22" font-weight="800"
+              fill="url(#logo-grad)"
+              letter-spacing="3"
+              style="opacity:0"
+            >CODE THONY</text>
+          </svg>
+        </a>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="blog.html" class="active">Logs</a>
+        <a href="docs.html">Docs</a>
+        <a href="contato.html">Contato</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="contato.html" class="btn-cta-nav">Contato // Ping</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Fullscreen HUD menu overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+      <button class="menu-close" id="menuClose" aria-label="Fechar menu">✕</button>
+      <span class="menu-overlay-label">// NAVIGATION MATRIX</span>
+      <nav class="menu-overlay-nav">
+        <a href="index.html" class="menu-link">Home</a>
+        <a href="projetos.html" class="menu-link">Projetos</a>
+        <a href="blog.html" class="menu-link active">Logs</a>
+        <a href="docs.html" class="menu-link">Docs</a>
+        <a href="contato.html" class="menu-link">Contato</a>
+      </nav>
+    </div>
+
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero" aria-labelledby="logs-title">
+        <div class="container page-hero__inner">
+          <span class="hud-kicker fade-in">BRAIN DUMP // LOGS DE TERMINAL</span>
+          <h1 id="logs-title" class="fade-in">Logs &amp; Brain Dump</h1>
+          <p class="fade-in">Meus pensamentos, opiniões sem filtro sobre tecnologia, decisões de arquitetura, bastidores de código e assuntos aleatórios que valem o registro.</p>
+        </div>
+      </section>
+
+      <!-- Filter + Logs Grid -->
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar fade-in" role="group" aria-label="Filtrar logs por tag">
+            <button class="filter-btn active" data-filter="todos">#TODOS</button>
+            <button class="filter-btn" data-filter="tech">#TECH</button>
+            <button class="filter-btn" data-filter="arquitetura">#ARQUITETURA</button>
+            <button class="filter-btn" data-filter="opiniao">#OPINIÃO</button>
+            <button class="filter-btn" data-filter="aleatorio">#ALEATÓRIO</button>
+          </div>
+
+          <div class="shard-grid">
+
+            <!-- Log 1 -->
+            <article class="data-shard log-card fade-in"
+              tabindex="0"
+              role="button"
+              data-category="arquitetura tech"
+              data-log-template="log-042"
+              data-log-tag="#ARQUITETURA"
+              data-log-date="LOG_042 // 4 MIN DE LEITURA"
+              data-log-title="Por que Java + Spring Boot continuam imbatíveis em backend sério">
+              <div class="shard-meta">
+                <span class="tech-tag tech-tag--yellow">#Arquitetura</span>
+                <span class="log-card__date">LOG_042</span>
+              </div>
+              <h3 class="shard-title">Por que Java + Spring Boot continuam imbatíveis em backend sério</h3>
+              <p class="shard-desc">Enquanto a timeline discute o framework da semana, sistemas em produção continuam pedindo previsibilidade, tipagem forte e arquitetura limpa.</p>
+              <span class="log-card__readmore">Abrir Log completo →</span>
+            </article>
+
+            <!-- Log 2 -->
+            <article class="data-shard log-card fade-in"
+              tabindex="0"
+              role="button"
+              data-category="tech"
+              data-log-template="log-041"
+              data-log-tag="#TECH"
+              data-log-date="LOG_041 // 5 MIN DE LEITURA"
+              data-log-title="Rodando LLMs no fluxo diário de análise de mercado no Trade Mind">
+              <div class="shard-meta">
+                <span class="tech-tag">#Tech</span>
+                <span class="log-card__date">LOG_041</span>
+              </div>
+              <h3 class="shard-title">Rodando LLMs no fluxo diário de análise de mercado no Trade Mind</h3>
+              <p class="shard-desc">Como estruturei coleta determinística em Python antes de passar qualquer dado para o modelo — e por que prompt sozinho não faz milagre.</p>
+              <span class="log-card__readmore">Abrir Log completo →</span>
+            </article>
+
+            <!-- Log 3 -->
+            <article class="data-shard log-card fade-in"
+              tabindex="0"
+              role="button"
+              data-category="opiniao"
+              data-log-template="log-040"
+              data-log-tag="#OPINIÃO"
+              data-log-date="LOG_040 // 3 MIN DE LEITURA"
+              data-log-title="Construir em público vale mais do que 10 certificados guardados">
+              <div class="shard-meta">
+                <span class="tech-tag">#Opinião</span>
+                <span class="log-card__date">LOG_040</span>
+              </div>
+              <h3 class="shard-title">Construir em público vale mais do que 10 certificados guardados</h3>
+              <p class="shard-desc">Nada substitui um repositório vivo, decisões reais de engenharia e cicatrizes de deploy em produção.</p>
+              <span class="log-card__readmore">Abrir Log completo →</span>
+            </article>
+
+            <!-- Log 4 -->
+            <article class="data-shard log-card fade-in"
+              tabindex="0"
+              role="button"
+              data-category="aleatorio tech"
+              data-log-template="log-039"
+              data-log-tag="#ALEATÓRIO"
+              data-log-date="LOG_039 // 4 MIN DE LEITURA"
+              data-log-title="Montando meu próprio CyberDeck com Raspberry Pi: diário de bancada">
+              <div class="shard-meta">
+                <span class="tech-tag">#Aleatório</span>
+                <span class="log-card__date">LOG_039</span>
+              </div>
+              <h3 class="shard-title">Montando meu próprio CyberDeck com Raspberry Pi: diário de bancada</h3>
+              <p class="shard-desc">Escolha de tela, bateria, layout de teclado mecânico e a sensação absurda de dar boot no Linux dentro de um hardware feito por você.</p>
+              <span class="log-card__readmore">Abrir Log completo →</span>
+            </article>
+
+          </div>
+
+          <div class="filter-empty-state" id="filterEmptyState" aria-live="polite">
+            <p class="filter-empty-message">&gt; NENHUM LOG ENCONTRADO PARA ESTA TAG.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- HUD READER MODAL -->
+    <div class="hud-modal" id="logModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="logModalTitle">
+      <div class="hud-modal__dialog">
+        <div class="hud-modal__header">
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span class="tech-tag tech-tag--yellow" id="logModalTag">#LOG</span>
+            <span class="log-card__date" id="logModalDate">LOG_000</span>
+          </div>
+          <button class="hud-modal__close" id="logModalClose" aria-label="Fechar leitura">✕</button>
+        </div>
+        <div class="hud-modal__body">
+          <h2 id="logModalTitle">Título do Log</h2>
+          <div id="logModalContent"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LOG CONTENT TEMPLATES (fácil de editar/expandir) -->
+    <template id="log-042">
+      <p>Quando comecei a desenhar o <strong>NC OS</strong>, testei várias stacks antes de bater o martelo. No fim, voltei para a combinação que entrega mais velocidade real quando o projeto passa da fase de protótipo: <strong>Java + Spring Boot</strong>.</p>
+      <p>Com Java moderno (Records, Pattern Matching, Virtual Threads), o argumento antigo de "verborragia" perdeu força, enquanto o ganho em manutenibilidade, observabilidade e fronteiras claras de domínio continua absurdo.</p>
+<pre>// Regra de ouro no meu backend:
+// 1. Domínio isolado de framework
+// 2. Contratos claros na entrada e saída
+// 3. Zero mágica escondida em produção</pre>
+      <p>No fim do dia, stack boa é a que te deixa dormir tranquilo depois do deploy na sexta-feira — e continuar evoluindo o sistema meses depois sem reescrever tudo do zero.</p>
+    </template>
+
+    <template id="log-041">
+      <p>Um dos maiores erros que vejo em projetos com IA é jogar dados crus (ou pior, dados incompletos) num prompt gigante esperando que a LLM "adivinhe" o contexto de mercado.</p>
+      <p>No <strong>Trade Mind</strong>, o fluxo é dividido em duas camadas bem separadas: primeiro um pipeline em <strong>Python</strong> coleta cotações da B3 e Cripto, calcula indicadores objetivos (médias, volume, volatilidade e variações) e gera um payload JSON limpo. Só depois a LLM entra para sintetizar cenários e gerar o resumo diário legível.</p>
+<pre>collect_market_data() -> compute_indicators() -> structured_json -> llm_briefing()</pre>
+      <p>Separar cálculo determinístico de interpretação semântica reduz alucinação drasticamente e torna cada decisão auditável.</p>
+    </template>
+
+    <template id="log-040">
+      <p>Durante muito tempo achei que só deveria mostrar um projeto quando ele estivesse "100% perfeito". O resultado? Projetos incríveis ficavam mofando em pastas locais enquanto ninguém sabia o que eu era capaz de construir.</p>
+      <p>Criar o hub <strong>Code Thony</strong> é justamente virar essa chave: documentar o que estou construindo, abrir materiais úteis no Data Vault e compartilhar tanto os acertos quanto os bugs que me fizeram aprender de verdade.</p>
+      <p>Se você está travado esperando o momento ideal para publicar seu código ou escrever seu primeiro post técnico: publique a versão 0.1 hoje e melhore em público.</p>
+    </template>
+
+    <template id="log-039">
+      <p>Sempre fui fascinado pela estética de terminais portáteis de ficção científica e Cyberpunk. Em vez de só admirar renders na internet, resolvi montar meu próprio <strong>CyberDeck</strong> usando um Raspberry Pi como cérebro.</p>
+      <p>O desafio mais divertido não é nem o software — é equilibrar consumo de energia, dissipação térmica, tela legível e ergonomia num chassi compacto que dê vontade de carregar na mochila.</p>
+      <p>Assim que fechar a revisão do gabinete e da lista de peças (BOM), vou subir o guia completo lá na aba <strong>Docs / Data Vault</strong> para quem quiser montar o seu também.</p>
+    </template>
+
+    <!-- FOOTER GLOBAL -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="../Image/logo.png" alt="CODE THONY" class="footer-logo-icon">
+          <span>CODE THONY <span class="footer-status">// SYSTEM ONLINE</span></span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Links do rodapé">
+          <a href="index.html">Home</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="blog.html">Logs</a>
+          <a href="docs.html">Docs</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Redes sociais">
+          <a href="https://github.com/Anthony-gabriell" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function animateLogo() {
+    var el = document.getElementById('atech-full');
+    if (!el) return;
+    var letters = ['C','CO','COD','CODE','CODE ','CODE T','CODE TH','CODE THO','CODE THON','CODE THONY'];
+    var i = 0;
+    el.style.opacity = '1';
+    function type() {
+      if (i < letters.length) {
+        el.textContent = letters[i];
+        i++;
+        setTimeout(type, 120);
+      } else {
+        setTimeout(erase, 1200);
+      }
+    }
+    function erase() {
+      var word = 'CODE THONY';
+      var j = word.length;
+      function del() {
+        if (j > 0) {
+          el.textContent = word.substring(0, j);
+          j--;
+          setTimeout(del, 80);
+        } else {
+          el.textContent = '';
+          setTimeout(animateLogo, 500);
+        }
+      }
+      del();
+    }
+    type();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', animateLogo);
+  } else {
+    animateLogo();
+  }
+})();
+</script>
+</body>
+</html>

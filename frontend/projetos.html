@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CODE THONY — Vitrine de projetos próprios de Gabriel Anthony: Trade Mind, NC OS, CyberDeck e experimentos de engenharia e IA.">
+  <title>CODE THONY // Projetos</title>
+
+  <!-- Google Fonts: Orbitron, Rajdhani & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="../Image/logo2.png">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script defer src="js/neural-bg.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+  <div class="page-content">
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar" aria-label="Navegação principal">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo-link" aria-label="CODE THONY — Página inicial">
+          <img src="../Image/logo.png" alt="CODE THONY" class="atech-tree-img">
+          <svg class="atech-logo-svg" width="260" height="36" viewBox="0 0 260 36" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#FCEE0A"/>
+                <stop offset="100%" stop-color="#00F0FF"/>
+              </linearGradient>
+            </defs>
+            <text id="atech-full" x="4" y="27"
+              font-family="'Orbitron', 'Arial Black', sans-serif"
+              font-size="22" font-weight="800"
+              fill="url(#logo-grad)"
+              letter-spacing="3"
+              style="opacity:0"
+            >CODE THONY</text>
+          </svg>
+        </a>
+      </div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="projetos.html" class="active">Projetos</a>
+        <a href="blog.html">Logs</a>
+        <a href="docs.html">Docs</a>
+        <a href="contato.html">Contato</a>
+      </div>
+
+      <div class="nav-right">
+        <a href="contato.html" class="btn-cta-nav">Contato // Ping</a>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Fullscreen HUD menu overlay -->
+    <div class="menu-overlay" id="menuOverlay">
+      <button class="menu-close" id="menuClose" aria-label="Fechar menu">✕</button>
+      <span class="menu-overlay-label">// NAVIGATION MATRIX</span>
+      <nav class="menu-overlay-nav">
+        <a href="index.html" class="menu-link">Home</a>
+        <a href="projetos.html" class="menu-link active">Projetos</a>
+        <a href="blog.html" class="menu-link">Logs</a>
+        <a href="docs.html" class="menu-link">Docs</a>
+        <a href="contato.html" class="menu-link">Contato</a>
+      </nav>
+    </div>
+
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero" aria-labelledby="projects-title">
+        <div class="container page-hero__inner">
+          <span class="hud-kicker fade-in">DATA SHARDS // PORTFÓLIO DE SISTEMAS</span>
+          <h1 id="projects-title" class="fade-in">Projetos &amp; Sistemas Próprios</h1>
+          <p class="fade-in">Aplicações, arquiteturas backend, agentes de IA e experimentos de hardware que eu projeto e construo no dia a dia.</p>
+        </div>
+      </section>
+
+      <!-- Filter + Data Shard Grid -->
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar fade-in" role="group" aria-label="Filtrar projetos">
+            <button class="filter-btn active" data-filter="todos">TODOS</button>
+            <button class="filter-btn" data-filter="online">ONLINE</button>
+            <button class="filter-btn" data-filter="dev">EM DESENVOLVIMENTO</button>
+            <button class="filter-btn" data-filter="ia">IA &amp; DADOS</button>
+            <button class="filter-btn" data-filter="hardware">HARDWARE DIY</button>
+          </div>
+
+          <div class="shard-grid">
+
+            <!-- Projeto 1: Trade Mind -->
+            <article class="data-shard fade-in" data-category="online ia">
+              <div class="shard-meta">
+                <span class="shard-code">SHARD // TM-01</span>
+                <span class="status-badge status-badge--online">
+                  <span class="status-dot status-dot--cyan"></span>
+                  ONLINE
+                </span>
+              </div>
+              <h3 class="shard-title">Trade Mind</h3>
+              <p class="shard-desc">
+                Plataforma de análise diária de ativos da B3 e Cripto. Automatiza coleta de dados de mercado, cruza indicadores técnicos e gera briefings objetivos assistidos por LLMs.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">IA / LLMs</span>
+                <span class="tech-tag">Cloudflare</span>
+                <span class="tech-tag">B3 &amp; Cripto</span>
+              </div>
+              <div class="shard-actions">
+                <!-- substituir pela URL real do app -->
+                <a href="#" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  Acessar App
+                </a>
+                <a href="https://github.com/Anthony-gabriell" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Projeto 2: NC OS -->
+            <article class="data-shard fade-in" data-category="dev">
+              <div class="shard-meta">
+                <span class="shard-code">SHARD // NC-02</span>
+                <span class="status-badge status-badge--dev">
+                  <span class="status-dot status-dot--yellow"></span>
+                  EM DESENVOLVIMENTO
+                </span>
+              </div>
+              <h3 class="shard-title">NC OS</h3>
+              <p class="shard-desc">
+                Ecossistema pessoal com estética Cyberpunk construído em Java e Spring Boot. Reúne gestão de rotinas, módulos de produtividade, telemetria pessoal e APIs modulares em uma única interface HUD.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Spring Boot</span>
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">PostgreSQL</span>
+              </div>
+              <div class="shard-actions">
+                <!-- substituir pela URL real do app -->
+                <a href="#" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                  Acessar App
+                </a>
+                <a href="https://github.com/Anthony-gabriell" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+            <!-- Projeto 3: CyberDeck -->
+            <article class="data-shard fade-in" data-category="dev hardware">
+              <div class="shard-meta">
+                <span class="shard-code">SHARD // CD-03</span>
+                <span class="status-badge status-badge--dev">
+                  <span class="status-dot status-dot--yellow"></span>
+                  EM DESENVOLVIMENTO
+                </span>
+              </div>
+              <h3 class="shard-title">CyberDeck</h3>
+              <p class="shard-desc">
+                Projeto de hardware DIY baseado em Raspberry Pi com chassi customizado, display dedicado e ambiente Linux enxuto para terminal portátil, scripts de rede e prototipagem offline.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Raspberry Pi</span>
+                <span class="tech-tag">Linux</span>
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Hardware DIY</span>
+              </div>
+              <div class="shard-actions">
+                <!-- substituir pelo link da documentação / galeria -->
+                <a href="docs.html" class="btn btn--primary btn--sm">
+                  <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+                  Acessar App / Docs
+                </a>
+                <a href="https://github.com/Anthony-gabriell" class="btn btn--outline btn--sm" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="filter-empty-state" id="filterEmptyState" aria-live="polite">
+            <p class="filter-empty-message">&gt; NENHUM DATA SHARD ENCONTRADO NESTA CATEGORIA.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER GLOBAL -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="../Image/logo.png" alt="CODE THONY" class="footer-logo-icon">
+          <span>CODE THONY <span class="footer-status">// SYSTEM ONLINE</span></span>
+        </div>
+
+        <nav class="footer-nav" aria-label="Links do rodapé">
+          <a href="index.html">Home</a>
+          <a href="projetos.html">Projetos</a>
+          <a href="blog.html">Logs</a>
+          <a href="docs.html">Docs</a>
+          <a href="contato.html">Contato</a>
+        </nav>
+
+        <div class="footer-socials" aria-label="Redes sociais">
+          <a href="https://github.com/Anthony-gabriell" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<script>
+(function() {
+  function animateLogo() {
+    var el = document.getElementById('atech-full');
+    if (!el) return;
+    var letters = ['C','CO','COD','CODE','CODE ','CODE T','CODE TH','CODE THO','CODE THON','CODE THONY'];
+    var i = 0;
+    el.style.opacity = '1';
+    function type() {
+      if (i < letters.length) {
+        el.textContent = letters[i];
+        i++;
+        setTimeout(type, 120);
+      } else {
+        setTimeout(erase, 1200);
+      }
+    }
+    function erase() {
+      var word = 'CODE THONY';
+      var j = word.length;
+      function del() {
+        if (j > 0) {
+          el.textContent = word.substring(0, j);
+          j--;
+          setTimeout(del, 80);
+        } else {
+          el.textContent = '';
+          setTimeout(animateLogo, 500);
+        }
+      }
+      del();
+    }
+    type();
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', animateLogo);
+  } else {
+    animateLogo();
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+/* ========================================
+   CODE THONY — HUD Components
+   Filters, Badges, Tags, Blog Modal, Vault
+   ======================================== */
+
+/* ============================
+   FILTER BAR (HUD TABS)
+   ============================ */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: var(--space-lg);
+}
+
+.filter-btn {
+  padding: 9px 18px;
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  background: rgba(17, 17, 24, 0.78);
+  color: var(--text-second);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  clip-path: var(--clip-tag);
+}
+
+.filter-btn:hover {
+  border-color: var(--cp-cyan);
+  color: var(--cp-cyan);
+  background: rgba(0, 240, 255, 0.1);
+}
+
+.filter-btn.active {
+  background: var(--cp-yellow);
+  border-color: var(--cp-yellow);
+  color: #0A0A0F;
+  font-weight: 700;
+  box-shadow: var(--glow-yellow);
+}
+
+/* Filter Empty State */
+.filter-empty-state {
+  display: none;
+  text-align: center;
+  padding: 56px 24px;
+  border: 1px dashed rgba(0, 240, 255, 0.28);
+  background: rgba(17, 17, 24, 0.65);
+  margin-bottom: var(--space-lg);
+}
+
+.filter-empty-message {
+  font-family: var(--font-mono);
+  color: var(--cp-cyan);
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+}
+
+/* ============================
+   STATUS BADGES & TECH TAGS
+   ============================ */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 10px;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  clip-path: var(--clip-tag);
+}
+
+.status-badge--online {
+  background: rgba(0, 240, 255, 0.12);
+  border: 1px solid var(--cp-cyan);
+  color: var(--cp-cyan);
+}
+
+.status-badge--dev {
+  background: rgba(252, 238, 10, 0.12);
+  border: 1px solid var(--cp-yellow);
+  color: var(--cp-yellow);
+}
+
+.status-badge--live {
+  background: rgba(255, 0, 60, 0.14);
+  border: 1px solid var(--cp-red);
+  color: var(--cp-red);
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tech-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  background: rgba(0, 240, 255, 0.08);
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  color: var(--cp-cyan);
+  letter-spacing: 0.06em;
+}
+
+.tech-tag--yellow {
+  background: rgba(252, 238, 10, 0.08);
+  border-color: rgba(252, 238, 10, 0.35);
+  color: var(--cp-yellow);
+}
+
+/* ============================
+   BLOG / LOGS CARDS & READER MODAL
+   ============================ */
+.log-card {
+  cursor: pointer;
+}
+
+.log-card__date {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.log-card__readmore {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cp-yellow);
+  margin-top: 6px;
+  transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.log-card:hover .log-card__readmore {
+  gap: 12px;
+  color: var(--cp-cyan);
+}
+
+/* Modal Reader */
+.hud-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(5, 5, 10, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.hud-modal.open {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.hud-modal__dialog {
+  width: 100%;
+  max-width: 780px;
+  max-height: 86vh;
+  overflow-y: auto;
+  background: var(--bg-base);
+  border: 1px solid var(--cp-yellow);
+  clip-path: var(--clip-card);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+}
+
+.hud-modal__header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  background: rgba(17, 17, 24, 0.96);
+  border-bottom: 1px solid rgba(252, 238, 10, 0.3);
+}
+
+.hud-modal__close {
+  background: rgba(255, 0, 60, 0.12);
+  border: 1px solid var(--cp-red);
+  color: var(--cp-red);
+  width: 36px;
+  height: 36px;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  cursor: pointer;
+  clip-path: var(--clip-tag);
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.hud-modal__close:hover {
+  background: var(--cp-red);
+  color: #0A0A0F;
+}
+
+.hud-modal__body {
+  padding: 28px 24px 36px;
+}
+
+.hud-modal__body h2 {
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+  color: var(--cp-yellow);
+  margin: 10px 0 18px;
+}
+
+.hud-modal__body p {
+  font-size: 1.04rem;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  line-height: 1.75;
+}
+
+.hud-modal__body pre {
+  background: #08080D;
+  border: 1px solid rgba(0, 240, 255, 0.28);
+  border-left: 3px solid var(--cp-cyan);
+  padding: 14px 16px;
+  overflow-x: auto;
+  margin: 18px 0;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--cp-cyan);
+}
+
+/* ============================
+   DOCS / DATA VAULT CARDS
+   ============================ */
+.vault-card__icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(252, 238, 10, 0.08);
+  border: 1px solid rgba(252, 238, 10, 0.35);
+  color: var(--cp-yellow);
+  font-size: 1.15rem;
+  clip-path: var(--clip-tag);
+}
+
+.vault-card__info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  padding-top: 10px;
+  border-top: 1px dashed rgba(0, 240, 255, 0.18);
+}
+
+/* Home recent logs compact list */
+.recent-logs-list {
+  display: grid;
+  gap: 16px;
+}
+
+.recent-log-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 22px;
+  background: rgba(20, 20, 31, 0.82);
+  border: 1px solid rgba(0, 240, 255, 0.2);
+  border-left: 3px solid var(--cp-yellow);
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.recent-log-row:hover {
+  transform: translateX(4px);
+  border-color: var(--cp-cyan);
+  background: rgba(27, 27, 42, 0.94);
+}
+
+.recent-log-row__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  .recent-logs-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
