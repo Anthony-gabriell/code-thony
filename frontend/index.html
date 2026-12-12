@@ -21,6 +21,7 @@
 
   <script defer src="js/neural-bg.js"></script>
   <script defer src="js/main.js"></script>
+  <script defer src="js/blackwall-scroll.js"></script>
 </head>
 <body>
 
@@ -80,67 +81,69 @@
       </nav>
     </div>
 
-    <main>
-      <!-- HERO SECTION -->
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-particles-wrap">
-          <canvas id="hero-particles" aria-hidden="true"></canvas>
-        </div>
+    <!-- HERO SECTION (Sticky Curtain Base) -->
+    <section class="hero" id="heroSection" aria-labelledby="hero-title">
+      <div class="hero-bg-layer" id="heroBgLayer" aria-hidden="true"></div>
 
-        <div class="container hero-grid">
-          <div class="hero-content">
-            <div class="hero-status-bar fade-in">
-              <span class="status-dot"></span>
-              <span>SISTEMA ONLINE // GABRIEL ANTHONY</span>
-            </div>
+      <div class="hero-particles-wrap">
+        <canvas id="hero-particles" aria-hidden="true"></canvas>
+      </div>
 
-            <h1 id="hero-title" class="fade-in">
-              <span class="glitch-word">CODE.</span> BUILD.<br>DEPLOY.
-            </h1>
+      <div class="container hero-grid">
+        <div class="hero-content" id="heroContent">
+          <div class="hero-status-bar fade-in">
+            <span class="status-dot"></span>
+            <span>SISTEMA ONLINE // GABRIEL ANTHONY</span>
+          </div>
 
-            <p class="hero-subtitle fade-in">
-              <strong>Desenvolvedor de Software.</strong> Transformo ideias complexas em sistemas reais, APIs escaláveis e soluções com IA. Explore meus projetos ou me chame para tirar o seu do papel.
-            </p>
+          <h1 id="hero-title" class="fade-in">
+            <span class="glitch-word">CODE.</span> BUILD.<br>DEPLOY.
+          </h1>
 
-            <div class="hero-actions fade-in">
-              <a href="projetos.html" class="btn btn--primary">
-                <i class="fa-solid fa-microchip" aria-hidden="true"></i>
-                Ver Projetos
-              </a>
-              <a href="contato.html" class="btn btn--outline">
-                <i class="fa-solid fa-terminal" aria-hidden="true"></i>
-                Entrar em Contato
-              </a>
-            </div>
+          <p class="hero-subtitle fade-in">
+            <strong>Desenvolvedor de Software.</strong> Transformo ideias complexas em sistemas reais, APIs escaláveis e soluções com IA. Explore meus projetos ou me chame para tirar o seu do papel.
+          </p>
 
-            <div class="hero-credibility fade-in" aria-label="Destaques técnicos">
-              <span class="hero-cred-item">
-                <i class="fa-solid fa-bolt" aria-hidden="true"></i>
-                Disponível para projetos &amp; times
-              </span>
-              <span class="hero-cred-sep" aria-hidden="true">//</span>
-              <span class="hero-cred-item">
-                <i class="fa-brands fa-java" aria-hidden="true"></i>
-                Java &amp; Spring Boot
-              </span>
-              <span class="hero-cred-sep" aria-hidden="true">//</span>
-              <span class="hero-cred-item">
-                <i class="fa-solid fa-microchip" aria-hidden="true"></i>
-                Automação &amp; LLMs
-              </span>
-            </div>
+          <div class="hero-actions fade-in">
+            <a href="projetos.html" class="btn btn--primary">
+              <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+              Ver Projetos
+            </a>
+            <a href="contato.html" class="btn btn--outline">
+              <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+              Entrar em Contato
+            </a>
+          </div>
+
+          <div class="hero-credibility fade-in" aria-label="Destaques técnicos">
+            <span class="hero-cred-item">
+              <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+              Disponível para projetos &amp; times
+            </span>
+            <span class="hero-cred-item">
+              <i class="fa-brands fa-java" aria-hidden="true"></i>
+              Java &amp; Spring Boot
+            </span>
+            <span class="hero-cred-item">
+              <i class="fa-solid fa-microchip" aria-hidden="true"></i>
+              Automação &amp; LLMs
+            </span>
           </div>
         </div>
+      </div>
 
-        <!-- Scroll indicator -->
-        <div class="hero__scroll" aria-hidden="true">
-          <span>ROLAR</span>
-          <i class="fa-solid fa-angles-down"></i>
-        </div>
-      </section>
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" id="heroScroll" aria-hidden="true">
+        <span>ROLAR</span>
+        <i class="fa-solid fa-angles-down"></i>
+      </div>
+    </section>
 
-      <!-- FEATURED PROJECTS PREVIEW -->
-      <section class="section" aria-labelledby="projects-preview-title">
+    <!-- CURTAIN CONTENT LAYER (Slides over Sticky Hero) -->
+    <div class="curtain-layer">
+      <main>
+        <!-- FEATURED PROJECTS PREVIEW -->
+      <section class="section" id="featuredProjects" aria-labelledby="projects-preview-title">
         <div class="container">
           <div class="section-header--split fade-in">
             <div>
@@ -151,7 +154,7 @@
           </div>
 
           <div class="highlights-grid">
-            <article class="data-shard fade-in">
+            <article class="data-shard project-reveal-card" data-reveal-index="0">
               <div class="shard-meta">
                 <span class="shard-code">PROJETO // 001</span>
                 <span class="status-badge status-badge--online">
@@ -172,7 +175,7 @@
               </div>
             </article>
 
-            <article class="data-shard fade-in">
+            <article class="data-shard project-reveal-card" data-reveal-index="1">
               <div class="shard-meta">
                 <span class="shard-code">PROJETO // 002</span>
                 <span class="status-badge status-badge--dev">
@@ -192,7 +195,7 @@
               </div>
             </article>
 
-            <article class="data-shard fade-in">
+            <article class="data-shard project-reveal-card" data-reveal-index="2">
               <div class="shard-meta">
                 <span class="shard-code">PROJETO // 003</span>
                 <span class="status-badge status-badge--dev">
@@ -355,31 +358,32 @@
       </section>
     </main>
 
-    <!-- FOOTER GLOBAL -->
-    <footer class="footer">
-      <div class="container footer-inner">
-        <div class="footer-brand">
-          <img src="../Image/logo.png" alt="CODE THONY" class="footer-logo-icon">
-          <span>CODE THONY <span class="footer-status">// SYSTEM ONLINE</span></span>
-        </div>
+      <!-- FOOTER GLOBAL -->
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div class="footer-brand">
+            <img src="../Image/logo.png" alt="CODE THONY" class="footer-logo-icon">
+            <span>CODE THONY <span class="footer-status">// SYSTEM ONLINE</span></span>
+          </div>
 
-        <nav class="footer-nav" aria-label="Links do rodapé">
-          <a href="index.html">Home</a>
-          <a href="projetos.html">Projetos</a>
-          <a href="blog.html">Logs</a>
-          <a href="docs.html">Docs</a>
-          <a href="contato.html">Contato</a>
-        </nav>
+          <nav class="footer-nav" aria-label="Links do rodapé">
+            <a href="index.html">Home</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="blog.html">Logs</a>
+            <a href="docs.html">Docs</a>
+            <a href="contato.html">Contato</a>
+          </nav>
 
-        <div class="footer-socials" aria-label="Redes sociais">
-          <a href="https://github.com/Anthony-gabriell" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-          <!-- substituir pelas URLs reais -->
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <div class="footer-socials" aria-label="Redes sociais">
+            <a href="https://github.com/Anthony-gabriell" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <!-- substituir pelas URLs reais -->
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
         </div>
-      </div>
-    </footer>
+      </footer>
+    </div>
 
   </div>
 

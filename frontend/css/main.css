@@ -87,7 +87,7 @@ body {
     linear-gradient(rgba(0, 240, 255, 0.028) 1px, transparent 1px),
     linear-gradient(90deg, rgba(0, 240, 255, 0.028) 1px, transparent 1px);
   background-size: 48px 48px;
-  overflow-x: hidden;
+  overflow-x: clip;
   min-height: 100vh;
 }
 
@@ -594,14 +594,39 @@ p {
    HERO — NIGHT CITY TERMINAL
    ============================ */
 .hero {
-  min-height: 100vh;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 100vh;
+  min-height: 580px;
   display: flex;
   align-items: center;
-  padding: calc(var(--navbar-h) + 48px) 0 88px;
-  position: relative;
+  padding: calc(var(--navbar-h) + 32px) 0 64px;
   overflow: hidden;
+  background-color: var(--bg-deep);
+}
+
+/* Layer 1: GPU-composited background image for sticky depth zoom */
+.hero-bg-layer {
+  position: absolute;
+  inset: -4% 0;
+  z-index: 0;
+  background: url('../assets/capa2.png') center right / cover no-repeat;
+  transform: translate3d(0, 0, 0) scale(1);
+  filter: brightness(1);
+  will-change: transform, filter;
+  pointer-events: none;
+}
+
+/* Directional gradient (left dark for contrast, right open for neon art) + bottom fade */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
   background:
-    linear-gradient(to top, #0A0A0F 0%, rgba(10, 10, 15, 0.62) 13%, rgba(10, 10, 15, 0) 30%),
+    linear-gradient(to top, #0A0A0F 0%, rgba(10, 10, 15, 0.65) 14%, rgba(10, 10, 15, 0) 32%),
     linear-gradient(
       90deg,
       rgba(10, 10, 15, 0.94) 0%,
@@ -609,15 +634,13 @@ p {
       rgba(10, 10, 15, 0.64) 55%,
       rgba(10, 10, 15, 0.25) 78%,
       rgba(10, 10, 15, 0.15) 100%
-    ),
-    url('../assets/capa2.png') center right / cover no-repeat;
-  border-bottom: 1px solid rgba(252, 238, 10, 0.18);
+    );
 }
 
 .hero-particles-wrap {
   position: absolute;
   inset: 0;
-  z-index: 0;
+  z-index: 1;
   pointer-events: none;
   overflow: hidden;
 }
@@ -644,6 +667,38 @@ p {
   flex-direction: column;
   align-items: flex-start;
   gap: 20px;
+  transform-origin: left center;
+  will-change: transform, opacity;
+}
+
+/* ============================
+   STICKY CURTAIN CONTENT LAYER
+   ============================ */
+.curtain-layer {
+  position: relative;
+  z-index: 2;
+  background-color: #0A0A0F;
+  background-image:
+    linear-gradient(rgba(0, 240, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 240, 255, 0.028) 1px, transparent 1px);
+  background-size: 48px 48px;
+  box-shadow: 0 -24px 56px rgba(0, 0, 0, 0.8);
+}
+
+/* 2px neon HUD energy line slicing over the Hero */
+.curtain-layer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--cp-yellow) 0%, var(--cp-cyan) 100%);
+  box-shadow:
+    0 -4px 16px rgba(252, 238, 10, 0.45),
+    0 -8px 28px rgba(0, 240, 255, 0.35);
+  pointer-events: none;
+  z-index: 3;
 }
 
 .hero-status-bar {
@@ -711,19 +766,19 @@ p {
   margin-top: 6px;
 }
 
-/* Discreet HUD Credibility Bar */
+/* Vertical HUD Credibility Bar */
 .hero-credibility {
   width: 100%;
-  max-width: 640px;
+  max-width: 520px;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 14px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
   margin-top: 10px;
-  padding-top: 18px;
+  padding-top: 16px;
   border-top: 1px solid rgba(0, 240, 255, 0.18);
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.04em;
   color: var(--text-second);
@@ -732,27 +787,16 @@ p {
 .hero-cred-item {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
+  line-height: 1.4;
 }
 
 .hero-cred-item i {
   color: var(--cp-yellow);
-  font-size: 0.8rem;
-}
-
-.hero-cred-sep {
-  color: rgba(0, 240, 255, 0.38);
-  font-size: 0.7rem;
-  user-select: none;
-}
-
-@media (max-width: 639px) {
-  .hero-cred-sep {
-    display: none;
-  }
-  .hero-credibility {
-    gap: 8px 18px;
-  }
+  font-size: 0.82rem;
+  width: 16px;
+  text-align: center;
+  flex-shrink: 0;
 }
 
 /* Scroll indicator */

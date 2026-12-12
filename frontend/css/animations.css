@@ -66,4 +66,18 @@
   .glitch-word:hover {
     animation: none;
   }
+  .hero-bg-layer,
+  .hero-content {
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+    will-change: auto;
+  }
+  .project-reveal-card {
+    opacity: 1;
+    transform: none;
+    clip-path: var(--clip-card);
+    transition: border-color 0.25s ease, background 0.25s ease;
+    will-change: auto;
+  }
 }
