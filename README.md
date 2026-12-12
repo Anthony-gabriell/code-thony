@@ -1,61 +1,75 @@
-# ATECH Website — Layer 1 (Frontend)
+# CODE THONY — Hub Pessoal & Portfólio
 
-Institutional landing page for ATECH, a technology and AI company. Features a product catalog, free and paid ebooks, and redirects to external products. Built as a static site with no backend dependency.
+Hub pessoal e portfólio de engenharia de software de **Gabriel Anthony (Code Thony)**. Projetado com estética **Cyberpunk 2077 (HUD / Night City)** para centralizar projetos próprios, soluções para clientes, logs técnicos, materiais abertos (*Data Vault*) e canais diretos de contato.
 
-## Folder Structure
+Construído como uma aplicação estática leve, rápida e sem dependência de backend ou frameworks pesados.
 
-```
-atech-site/
+---
+
+## Estrutura do Projeto
+
+```text
+code-thony/
 ├── frontend/
-│   ├── index.html          — Home page (hero, offerings, CTA, footer)
-│   ├── produtos.html       — Products catalog with category filtering
-│   ├── contato.html        — Contact page with info + form
+│   ├── index.html              — Home (Hero cinematográfico, Sticky Curtain Reveal, Projetos, Stack e Logs)
+│   ├── projetos.html           — Vitrine filtrável de projetos e sistemas (próprios e clientes)
+│   ├── blog.html               — Logs & Brain Dump com filtro por tags e modal de leitura HUD
+│   ├── docs.html               — Docs & Data Vault (guias, PDFs, roadmaps e templates gratuitos)
+│   ├── contato.html            — Canais diretos, status de disponibilidade e formulário HUD
+│   ├── assets/                 — Imagens de capa e fontes
 │   ├── css/
-│   │   ├── main.css        — Base styles, layout, typography, responsive
-│   │   ├── animations.css  — Fade-in, glow, hover transitions
+│   │   ├── main.css            — Estilos base, layout, tipografia, gradiente do Hero e responsividade
+│   │   ├── components.css      — Cards HUD (Data Shards), botões chanfrados, filtros e modais
+│   │   └── animations.css      — Transições, fade-in, glitch sutil e efeitos de hover
 │   └── js/
-│       ├── main.js         — Scroll observer, navbar, mobile menu, filters
-│       └── neural-bg.js    — Canvas neural network background animation
+│       ├── main.js             — Intersection Observer, navbar, menu mobile, filtros e modal de logs
+│       ├── neural-bg.js        — Animação de rede neural em HTML5 Canvas
+│       └── blackwall-scroll.js — Transição Sticky Curtain Reveal, parallax do Hero e Decode Reveal
+├── Image/
+│   └── logo.png                — Logo da árvore neural (navbar, footer e favicon)
 └── README.md
 ```
 
-## How to Run
+---
 
-Just open `frontend/index.html` in any modern browser. No server or build step required.
+## Como Executar
 
-```
+Basta abrir o arquivo `frontend/index.html` em qualquer navegador moderno (ou usar uma extensão como *Live Server*). Não exige etapa de build nem servidor backend.
+
+```bash
 open frontend/index.html        # macOS
 start frontend/index.html       # Windows
 xdg-open frontend/index.html    # Linux
 ```
 
-## Pending (Future Layers)
+---
 
-- **Layer 2** — Backend integration (contact form submission, CMS)
-- **Layer 3** — Real product links (Hotmart, Kiwify, external platforms)
-- **Layer 4** — Blog, testimonials, analytics
+## Identidade Visual
 
-## Color Palette
+### Paleta de Cores
 
-| Token          | Value                    | Usage                        |
-|----------------|--------------------------|------------------------------|
-| `--color-bg-deep`  | `#0F2F2A`              | Main background              |
-| `--color-bg-base`  | `#1F5C4E`              | Interface base               |
-| `--color-accent`   | `#6FAF9F`              | Highlights, hover, brand     |
-| `--color-white`    | `#F5F5F5`              | Main text                    |
-| `--color-gray`     | `#D9D9D9`              | Borders, secondary text      |
-| `--color-glow`     | `rgba(111,175,159,0.15)` | Glow effects               |
+| Uso | Cor | Referência |
+| :--- | :--- | :--- |
+| Fundo Principal | `#0A0A0F` | Base escura de alto contraste |
+| Superfície / Cards | `#111118` | Containers HUD e *Data Shards* |
+| Destaque Primário | `#FCEE0A` | Amarelo Cyberpunk (CTAs, bordas ativas, detalhes HUD) |
+| Destaque Secundário | `#00F0FF` | Ciano Neon (links, tags técnicas, linha de energia) |
+| Status / Alerta | `#FF003C` | Vermelho/Magenta (badges de status online) |
 
-## Typography
+### Tipografia
 
-- **Headings:** [Syne](https://fonts.google.com/specimen/Syne) — bold, tight letter-spacing
-- **Body:** [DM Sans](https://fonts.google.com/specimen/DM+Sans) — weight 400, line-height 1.7
+* **Títulos:** `Orbitron` — geométrica, futurista e de alto impacto
+* **Corpo:** `Rajdhani` — limpa, técnica e legível
+* **Metadados & HUD:** `JetBrains Mono` — monoespaçada para códigos, badges e tags
 
-## Technologies Used
+---
 
-- HTML5 (semantic, accessible)
-- CSS3 (custom properties, grid, flexbox, media queries)
-- Vanilla JavaScript (ES6+, no frameworks)
-- HTML5 Canvas (neural background animation)
-- SVG (inline icons and illustrations)
-- Intersection Observer API (scroll animations)
+## Tecnologias Utilizadas
+
+* **HTML5** semântico e acessível
+* **CSS3** (Custom Properties, Grid, Flexbox, `clip-path`, `position: sticky` e Media Queries)
+* **JavaScript Vanilla (ES6+)** modular, sem dependências externas
+* **HTML5 Canvas** (rede neural interativa e partículas no Hero)
+* **SVG Inline** (animação interativa de digitação do título `CODE THONY`)
+* **Intersection Observer API & `requestAnimationFrame`** (animações fluidas a 60 FPS com suporte a `prefers-reduced-motion`)
+
